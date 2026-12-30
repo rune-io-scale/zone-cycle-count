@@ -1,0 +1,1 @@
+Fetches DNS zone telemetry containing host battery cycle entries from an HTTP URL and prints plain summary counts. Produces uncolored text by default for safe cron logging.
